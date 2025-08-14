@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.I.D.S - Advanced Innovative Development Squad</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <script src="scripts/script.js" defer></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">A.I.D.S</a>
+    <i class="bx bx-menu" id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home" class="active">Início</a>
+      <a href="#about">Sobre</a>
+      <a href="#services">Serviços</a>
+      <a href="#portfolio">Projetos</a>
+      <a href="#contact">Contato</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Bem-vindo à</h3>
+      <h1>A.I.D.S</h1>
+      <h3>Somos <span class="multiple-text"></span></h3>
+      <p>
+        O <b>Advanced Innovative Development Squad</b> é uma equipe multidisciplinar dedicada a criar soluções digitais inovadoras.
+        Nossa missão é transformar ideias em realidade por meio de colaboração, tecnologia de ponta e criatividade.
+      </p>
+      <div class="social-media">
+        <a href="https://github.com/SeuRepositorio" target="_blank"><i class="bx bxl-github"></i></a>
+        <a href="https://www.linkedin.com" target="_blank"><i class="bx bxl-linkedin"></i></a>
+      </div>
+      <a href="#about" class="btn">Conheça a equipe</a>
+    </div>
+    <div class="home-img">
+      <img src="img/team.jpg" alt="Equipe A.I.D.S">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="img/work.jpg" alt="Trabalho em equipe">
+    </div>
+    <div class="about-content">
+      <h2 class="heading">Sobre <span>Nós</span></h2>
+      <h3>Somos desenvolvedores FrontEnd</h3>
+      <p>
+        Somos um grupo apaixonado por tecnologia, design e inovação. Acreditamos no poder do trabalho colaborativo para resolver
+        problemas complexos e gerar impacto positivo. Atuamos em diversas frentes — do <b>Front-End</b> ao <b>Back-End</b>, passando por
+        design de interfaces e automação de processos.
+      </p>
+      <a href="#services" class="btn">Ver Serviços</a>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <h2 class="heading">Serviços <span>Oferecidos</span></h2>
+    <div class="services-container">
+      <div class="services-box">
+        <i class="bx bx-code"></i>
+        <h3>Desenvolvimento Web</h3>
+        <p>
+          Criamos sites, sistemas e aplicações web sob medida, usando tecnologias modernas para garantir desempenho,
+          segurança e experiência do usuário excepcionais.
+        </p>
+        <a href="#contact" class="btn">Saiba mais</a>
+      </div>
+      <div class="services-box">
+        <i class='bx bx-cog'></i>
+        <h3>Manutenção e Suporte</h3>
+        <p>
+          Oferecemos manutenção preventiva e corretiva, garantindo que seus sistemas e plataformas funcionem de forma estável
+          e segura 24/7.
+        </p>
+        <a href="#contact" class="btn">Saiba mais</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <h2 class="heading">Nossos <span>Projetos</span></h2>
+    <div class="portfolio-container">
+      <div class="portfolio-box">
+        <iframe src="relogio/relogio.html" frameborder="0" width="1200" height="580"></iframe>
+        <div class="portfolio-layer">
+          <h4>Relógio Digital</h4>
+          <p>Aplicação simples e elegante para exibir a hora atual em tempo real.</p>
+          <a href="relogio/relogio.html" target="_blank"><i class='bx bx-link-external'></i></a>
+        </div>
+      </div>
+      <div class="portfolio-box">
+        <iframe src="lista_de_tarefas/index.html" frameborder="0" width="1200" height="580"></iframe>
+        <div class="portfolio-layer">
+          <h4>Lista de Tarefas</h4>
+          <p>Ferramenta para criar, gerenciar e organizar tarefas diárias de forma simples.</p>
+          <a href="lista_de_tarefas/index.html" target="_blank"><i class='bx bx-link-external'></i></a>
+        </div>
+      </div>
+      <div class="portfolio-box">
+        <iframe src="cronometro_regressivo/index.html" frameborder="0" width="1200" height="580"></iframe>
+        <div class="portfolio-layer">
+          <h4>Cronômetro Regressivo</h4>
+          <p>Defina um tempo específico e acompanhe a contagem regressiva em tempo real.</p>
+          <a href="cronometro_regressivo/index.html" target="_blank"><i class='bx bx-link-external'></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="heading">Entre em <span>Contato</span></h2>
+    <form action="mailto:contato@example.com" method="post" enctype="text/plain">
+      <div class="input-box">
+        <input type="text" name="nome" placeholder="Nome Completo">
+        <input type="email" name="email" placeholder="Endereço de Email">
+      </div>
+      <div class="input-box">
+        <input type="number" name="telefone" placeholder="Número de Telefone">
+        <input type="text" name="assunto" placeholder="Assunto">
+      </div>
+      <textarea name="mensagem" cols="30" rows="10" placeholder="Sua Mensagem"></textarea>
+      <input type="submit" value="Enviar Mensagem" class="btn">
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-text">
+      <p>Copyright &copy; 2025 A.I.D.S | Todos os direitos reservados.</p>
+    </div>
+    <div class="footer-iconTop">
+      <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+    </div>
+  </footer>
+</body>
+</html>
