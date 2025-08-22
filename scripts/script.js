@@ -62,6 +62,34 @@ const typed = new Typed('.multiple-text', {
     backDelay:1000,
     loop:true
 });
+// ===== Controle de Música =====
+const music = document.getElementById("bg-music");
+const musicBtn = document.getElementById("music-btn");
 
+let isPlaying = true;
+
+// Desbloqueio automático com movimento do mouse ou toque
+function enableMusic() {
+  music.muted = false;
+  music.play();
+  document.removeEventListener("mousemove", enableMusic);
+  document.removeEventListener("touchstart", enableMusic);
+}
+document.addEventListener("mousemove", enableMusic);
+document.addEventListener("touchstart", enableMusic);
+
+// Botão Play/Pause
+musicBtn.addEventListener("click", () => {
+  if (isPlaying) {
+    music.pause();
+    musicBtn.classList.remove("bx-pause");
+    musicBtn.classList.add("bx-play");
+  } else {
+    music.play();
+    musicBtn.classList.remove("bx-play");
+    musicBtn.classList.add("bx-pause");
+  }
+  isPlaying = !isPlaying;
+});
 
 

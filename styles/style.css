@@ -583,3 +583,29 @@ span {
     margin: 2rem 1rem 2.5rem 0;
   }
 }
+/* Controle de música */
+.music-control {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--main-color);
+  color: var(--second--bg-color);
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 1rem var(--main-color);
+  cursor: pointer;
+  transition: .3s ease;
+  z-index: 200;
+}
+
+.music-control:hover {
+  transform: scale(1.1);
+}
+
+.music-control i {
+  font-size: 2.5rem;
+}
